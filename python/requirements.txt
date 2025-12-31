@@ -1,0 +1,14 @@
+# Python Dependencies for GraphRAG Core Logic
+# --------------------------------------------------
+# LLM/LangChain
+langchain-core
+langchain-openai
+langgraph
+# Graph Database (Simulating KGraph)
+neo4j
+# Vector Database (Simulating Elasticsearch)
+chromadb
+# Utilities
+numpy
+# NLP (for TextRank fallback)
+jieba

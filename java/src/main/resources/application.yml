@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: graphrag-backend
+
+graphrag:
+  kgraph:
+    host: kgraph.internal.company.com
+    port: 9669
+    username: graphrag_user
+    password: ${KGRAPH_PASSWORD}
+    connection_pool_size: 50
+    
+  elasticsearch:
+    host: es.internal.company.com
+    port: 9200
+    index_prefix: graphrag_
+    
+  python:
+    api_url: http://localhost:5000/api/v1/rag # 假设Python核心逻辑被封装为API
+    
+logging:
+  level:
+    com.graphrag.api: INFO
+    org.springframework: WARN

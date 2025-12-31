@@ -1,0 +1,8 @@
+# Java Dependencies for Spring Boot Backend
+# --------------------------------------------------
+# This is a conceptual file. Actual Java dependencies are managed by pom.xml.
+# To run the Java project, you need:
+# 1. Java 11+ SDK
+# 2. Maven 3.6+
+# 3. The actual KGraph client JAR (not publicly available, simulated in pom.xml)
+# 4. Lombok (IDE plugin recommended)
